@@ -180,7 +180,7 @@
       "localizedDescription": "Spotify Version: v9.2.2, EeveeSpotify Version: 7.5.1 Unpatched Version, pls use this if on Altstore/Sidestore, free cert",
       "size": 143420947,
       "subtitle": "Spotify 9.2.2 + EeveeSpotify 7.5.1 (Unpatched)",
-      "tintColor": "1DB954",
+      "tintColor": "#1DB954",
       "version": "9.2.2",
       "versionDate": "2026-12-01",
       "versionDescription": "Updated to Spotify v9.2.2, Full release notes on github",

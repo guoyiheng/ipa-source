@@ -34,6 +34,13 @@ def proxify(url):
     return PROXY_BASE + urllib.parse.quote(str(url), safe="")
 
 
+def normalize_tint(value):
+    if not value:
+        return value
+    value = str(value).strip()
+    return value if value.startswith("#") else "#" + value
+
+
 def remote_size(url):
     if not url:
         return None
@@ -50,7 +57,7 @@ def remote_size(url):
             request = urllib.request.Request(candidate, method="HEAD", headers=headers)
             with urllib.request.urlopen(request, timeout=15) as response:
                 value = response.headers.get("Content-Length")
-                if value and value.isdigit():
+                if value and value.isdigit() and int(value) > 0:
                     return int(value)
         except Exception:
             pass
@@ -60,7 +67,7 @@ def remote_size(url):
                 value = response.headers.get("Content-Range")
                 if value and "/" in value:
                     total = value.rsplit("/", 1)[1]
-                    if total.isdigit():
+                    if total.isdigit() and int(total) > 0:
                         return int(total)
         except Exception:
             pass
@@ -276,6 +283,8 @@ def main():
         "apps": apps,
     }
     for app in apps:
+        if app.get("tintColor"):
+            app["tintColor"] = normalize_tint(app["tintColor"])
         versions = app.get("versions") or []
         for version in versions:
             size = remote_size(version.get("downloadURL"))
@@ -286,6 +295,8 @@ def main():
         apply_proxy(app)
     if source.get("iconURL"):
         source["iconURL"] = proxify(source["iconURL"])
+    if source.get("tintColor"):
+        source["tintColor"] = normalize_tint(source["tintColor"])
     if args.source_url:
         source["sourceURL"] = args.source_url
 
