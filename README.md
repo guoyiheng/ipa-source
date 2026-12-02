@@ -2,19 +2,19 @@
 
 个人使用的 AltStore / LiveContainer IPA 源。
 
-主地址：
+主地址（R2 直链下载）：
 
 ```text
 https://ipa.yiheng.run/apps.json
 ```
 
-兼容备用源（Let’s Encrypt 证书链）：
+兼容备用源（Let’s Encrypt 证书链，回源 GitHub）：
 
 ```text
 https://ipa-source.pages.dev/apps-pages.json
 ```
 
-如果手机提示 TLS 错误、安全连接失败，优先改用备用源。备用源中的下载地址也全部走 `pages.dev`，不会再次连接自定义域名。
+主源的 IPA 文件会镜像到 Cloudflare R2，通过 `dl.yiheng.run` 下载；只有最新版本会镜像。备用源中的下载地址全部走 `pages.dev`，用于 R2 或自定义域不可用时排查。
 
 当前包含：
 
@@ -71,19 +71,21 @@ ipa.yiheng.run
 
 ## 下载代理
 
-主源的下载地址会写成：
+主源的下载地址会写成 R2 公共地址，例如：
 
 ```text
-https://ipa.yiheng.run/p.ipa?u=<原始下载地址>
+https://dl.yiheng.run/apps/<bundle-id>/<version>/<filename>.ipa
 ```
 
-备用源会写成：
+自动更新任务会从 GitHub Releases 下载最新 IPA，上传到 R2 的 `ipa-source` 存储桶，再把源里的最新版本地址改写为 R2 地址。若对象已存在且大小一致，会直接跳过重复上传。
+
+兼容备用源的下载地址仍会写成：
 
 ```text
 https://ipa-source.pages.dev/p.ipa?u=<原始下载地址>
 ```
 
-这个 Pages Function 会从 GitHub Releases 或 catbox 拉取文件，再通过 Cloudflare 转给手机。支持 `Range` 请求和断点续传，因此国内直连 GitHub 很慢时也能用；Eevee 原本在 catbox 上的 IPA 也能正常下载。
+这个 Pages Function 会从 GitHub Releases 或 catbox 拉取文件，再通过 Cloudflare 转给手机。支持 `Range` 请求和断点续传。
 
 代理只允许 GitHub 和 catbox 的地址，不是开放代理。
 
