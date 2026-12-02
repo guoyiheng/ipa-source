@@ -20,10 +20,11 @@
           "version": "12.46.1",
           "buildVersion": "1",
           "date": "2026-11-30",
-          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "downloadURL": "https://dl.yiheng.run/apps/com.atebits.Tweetie2/12.46.1/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
           "size": 296052296,
           "minOSVersion": "15.0",
-          "localizedDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46"
+          "localizedDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
+          "sha256": "b0d39f6614ada714c11dea14e9850640db02052a2993bb384e6d544b96049c11"
         },
         {
           "version": "12.39",
@@ -99,7 +100,7 @@
       "version": "12.46.1",
       "versionDate": "2026-11-30",
       "versionDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
-      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "downloadURL": "https://dl.yiheng.run/apps/com.atebits.Tweetie2/12.46.1/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
       "size": 296052296,
       "screenshotURLs": [
         "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline1.png",
@@ -121,14 +122,14 @@
       "version": "2.2.1",
       "versionDate": "2026-11-14",
       "versionDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
+      "downloadURL": "https://dl.yiheng.run/apps/com.example.piliplus/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
       "size": 25053075,
       "versions": [
         {
           "version": "2.2.1",
           "date": "2026-11-14",
           "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
+          "downloadURL": "https://dl.yiheng.run/apps/com.example.piliplus/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "size": 25053075,
           "buildNumber": "5655",
           "buildVersion": "5655",
@@ -148,7 +149,7 @@
           "version": "0.1.0",
           "buildVersion": "99",
           "date": "2026-12-01",
-          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
+          "downloadURL": "https://dl.yiheng.run/apps/io.nekohasekai.swipt/0.1.0/Swipt.ipa",
           "size": 48264251,
           "sha256": "d98e1d87bd5bce4bfe799660f41cdd2140a81c440d166790558cc02468d8bc85",
           "minOSVersion": "16.4",
@@ -166,7 +167,7 @@
       "version": "0.1.0",
       "versionDate": "2026-12-01",
       "versionDescription": "",
-      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
+      "downloadURL": "https://dl.yiheng.run/apps/io.nekohasekai.swipt/0.1.0/Swipt.ipa",
       "size": 48264251,
       "subtitle": "iOS automation platform",
       "tintColor": "#0A84FF"
@@ -175,7 +176,7 @@
       "name": "EeveeSpotifyReincarnated",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "SideloadLabs",
-      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
+      "downloadURL": "https://dl.yiheng.run/apps/com.spotify.client/9.2.2/spu47h.ipa",
       "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2F9fgova.JPG",
       "localizedDescription": "Spotify Version: v9.2.2, EeveeSpotify Version: 7.5.1 Unpatched Version, pls use this if on Altstore/Sidestore, free cert",
       "size": 143420947,
@@ -189,8 +190,9 @@
           "version": "9.2.2",
           "date": "2026-12-01",
           "localizedDescription": "Updated to Spotify v9.2.2, Full release notes on github",
-          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
-          "size": 143420947
+          "downloadURL": "https://dl.yiheng.run/apps/com.spotify.client/9.2.2/spu47h.ipa",
+          "size": 143420947,
+          "sha256": "27b30744e29438665501b180ae26ea38c55b204c92a1f38303fac0806799718c"
         }
       ],
       "category": "music"
