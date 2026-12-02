@@ -74,6 +74,12 @@ export async function onRequest({ request }) {
     if (value) headers.set(key, value);
   }
   headers.set("Cache-Control", "public, max-age=86400");
+  headers.set("X-Content-Type-Options", "nosniff");
+  if (/\.ipa$/i.test(target.pathname)) {
+    const name = decodeURIComponent(target.pathname.split("/").pop() || "app.ipa")
+      .replace(/["\\]/g, "");
+    headers.set("Content-Disposition", `attachment; filename="${name}"`);
+  }
 
   if (upstream.status === 304) {
     if (upstream.body) await upstream.body.cancel();

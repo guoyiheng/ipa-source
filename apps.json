@@ -3,7 +3,7 @@
   "identifier": "com.custom.sideloadsource",
   "subtitle": "NeoFreeBird、PiliPlus、Swipt、EeveeSpotify",
   "description": "个人使用的 AltStore / LiveContainer 源。",
-  "iconURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223575074%3Fv%3D4",
+  "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F223575074%3Fv%3D4",
   "tintColor": "#0A84FF",
   "apps": [
     {
@@ -12,7 +12,7 @@
       "developerName": "actuallyaridan, orionblur, nyaathea",
       "subtitle": "NeoFreeBird version 7.4.0",
       "localizedDescription": "NeoFreeBird, looking like the modern X app.",
-      "iconURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2Forionblur%2FNeoFreeBird%2Fv7%2Fresources%2Fx_icon_rounded.png",
+      "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2Forionblur%2FNeoFreeBird%2Fv7%2Fresources%2Fx_icon_rounded.png",
       "tintColor": "#000000",
       "category": "lifestyle",
       "versions": [
@@ -20,7 +20,7 @@
           "version": "12.46.1",
           "buildVersion": "1",
           "date": "2026-11-30",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
           "size": 296052296,
           "minOSVersion": "15.0",
           "localizedDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46"
@@ -29,7 +29,7 @@
           "version": "12.39",
           "buildVersion": "20",
           "date": "2026-11-06",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.3.1%2FNeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.3.1%2FNeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
           "size": 276966090,
           "minOSVersion": "15.0",
           "localizedDescription": "Version 7.3.1\n\nNew Features\n- Add a toggle for the Split View on iPad\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\n- Added a toggle to hide the “Made on X” footer\n- Added a section in settings to thank all translators for NeoFreeBird!\n- Updated X to 12.39\n\nFixes\n- Fixed the sharing domain not working\n- Fixed issues with custom tints and the classic tab bar\n- Fixed tab labels not showing on the old design\n- Fixed the legacy tab selector not respecting the profile button\n- Fixed the blur when scrolling from not being dim when dim theme was enabled\n- Fixed stale cached text overwriting others, causing text errors in the app\n- Fixed the padlock screen sometimes showing a black screen until a restart\n- Fixed the autoplay accessibility setting not respecting GIFs\n- Fixed the “No focus lost” option to never go back to the home tab\n- Fixed the app stopping audio when scrolling through muted videos on the timeline\n- Fixed the square avatar icon looking weird on Liquid Glass\n- Fixed verified users’ notifications not showing when the filter option was on\n- Fixed localization logic to be more durable and allow full sentence replacement"
@@ -38,7 +38,7 @@
           "version": "12.38.1",
           "buildVersion": "2",
           "date": "2026-10-28",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.3.0%2FNeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.3.0%2FNeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa",
           "size": 273143491,
           "minOSVersion": "15.0",
           "localizedDescription": "Version 7.3.0\n\nNew Features\n- Updated X to 12.38.1 (this now natively supports the iPhone Duo)\n- Added experimental support for the Liquid Glass redesign. Most features have been adapted for it, but a couple aren’t possible to implement (see “Known Issues”)\n- Hide the “Game” tab at the top of the timeline when a basketball game is ongoing\n- Added an option to hide the “Videos for You” feed\n- Added an option to reset settings\n- Added an option to use a custom color for the tint\n- Added a new split-view design for iPad which uses up the entire screen (instead of a stupid blown-up iPhone layout), allowing you to scroll the timeline in the left half and view an individual tweet or profile on the right half. This will not work on iPhone Duos since I do not have one to test this on, so right now it is hardcoded for iPads only.\n- Now hides the Money tab on profiles\n- Adds an option to hide the Quick Compose button (only on Liquid Glass)\n- Added a new method for blocking screenshot detection\n\nFixes\n- Made the app icon changer load differently to prevent the app hanging\n- Fixed quote tweets not being filtered in the timeline\n- Fixed downloading voice messages\n- Fixed crashes and general slowdowns with web logins\n- Fixed fast block not working\n- Fixed the message button on tweets being clickable when hidden\n- Fixed certain ads appearing on the timeline\n- Fixed the custom font not appearing in a couple places\n\nKnown Issues\n- The tweet source label option has been removed (again). X seems hellbent on burning all traces of Twitter (unlike us), so this feature will stay removed unless there’s another endpoint that can be used. Please ping @orionblur on Twitter if you think you’ve found such an endpoint, and we can take it to DMs.\n- The “Keep the navigation bar visible” toggle doesn’t work on Liquid Glass, as quite a few app components rely on the tab bar being hidden at times, and in my testing trying to change this caused frequent crashes."
@@ -47,7 +47,7 @@
           "version": "12.33",
           "buildVersion": "31",
           "date": "2026-10-16",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.2.0%2FNeoFreeBird-sideloaded-X_7.2.0_12.33.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.2.0%2FNeoFreeBird-sideloaded-X_7.2.0_12.33.ipa",
           "size": 262415275,
           "minOSVersion": "15.0",
           "localizedDescription": "New Features\n- Added an option to choose the default reply sort\n- Updated X to 12.33\n- Added an option to hide retweets and quotes from the “For You” page\n- Added option to convert t.co links and remove link tracking\n- Updated NFB settings to use the new settings design. You now hold the bird (or X) on the For You page to access NFB settings\n- Brought back the Tweet source labels!\n- Removed the “Money” tab\n- Enabling the option to hide views now also hides it in the tweet footer.\n\nFixes\n- Fixed more webview issues\n- NeoFreeBird now more reliably filters out video ads\n- Fixed hiding both the “Follow” and “Message” button on tweets\n- Tweaked the wording of the “Reply in web view” option to highlight it’s a fallback\n- Added localization support for the “Show quote numbers option”\n- Fixed the app crashing when adding more than 1 account"
@@ -56,7 +56,7 @@
           "version": "12.31.1",
           "buildVersion": "1",
           "date": "2026-10-10",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.1.1%2FNeoFreeBird-sideloaded-X_7.1.1_12.31.1.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.1.1%2FNeoFreeBird-sideloaded-X_7.1.1_12.31.1.ipa",
           "size": 260421912,
           "minOSVersion": "15.0",
           "localizedDescription": "Merged orionblur’s fork back into the main repo."
@@ -99,14 +99,14 @@
       "version": "12.46.1",
       "versionDate": "2026-11-30",
       "versionDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
-      "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
       "size": 296052296,
       "screenshotURLs": [
-        "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline1.png",
-        "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline2.png",
-        "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline3.png",
-        "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline4.png",
-        "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline5.png"
+        "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline1.png",
+        "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline2.png",
+        "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline3.png",
+        "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline4.png",
+        "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline5.png"
       ]
     },
     {
@@ -115,20 +115,20 @@
       "developerName": "bggRGjQaUbCoE",
       "subtitle": "Bilibili 第三方客户端",
       "localizedDescription": "使用 Flutter 开发的 Bilibili 第三方客户端，支持 iOS、iPad、Android、Windows 和 Linux。",
-      "iconURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fraw.githubusercontent.com%2FbggRGjQaUbCoE%2FPiliPlus%2Fmain%2Fassets%2Fimages%2Flogo%2Flogo.png",
+      "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FbggRGjQaUbCoE%2FPiliPlus%2Fmain%2Fassets%2Fimages%2Flogo%2Flogo.png",
       "tintColor": "#FB7299",
       "category": "entertainment",
       "version": "2.2.1",
       "versionDate": "2026-11-14",
       "versionDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-      "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
+      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
       "size": 25053075,
       "versions": [
         {
           "version": "2.2.1",
           "date": "2026-11-14",
           "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2FbggRGjQaUbCoE%2FPiliPlus%2Freleases%2Fdownload%2F2.2.1%2FPiliPlus_ios_2.2.1%252B5655.ipa",
           "size": 25053075,
           "buildNumber": "5655",
           "buildVersion": "5655",
@@ -141,14 +141,14 @@
       "bundleIdentifier": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
       "localizedDescription": "Swipt automates this iPhone or iPad with JavaScript swiplets.",
-      "iconURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2Ficon.png",
+      "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2Ficon.png",
       "category": "utilities",
       "versions": [
         {
           "version": "0.1.0",
           "buildVersion": "99",
           "date": "2026-12-01",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
           "size": 48264251,
           "sha256": "d98e1d87bd5bce4bfe799660f41cdd2140a81c440d166790558cc02468d8bc85",
           "minOSVersion": "16.4",
@@ -166,7 +166,7 @@
       "version": "0.1.0",
       "versionDate": "2026-12-01",
       "versionDescription": "",
-      "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
+      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
       "size": 48264251,
       "subtitle": "iOS automation platform",
       "tintColor": "#0A84FF"
@@ -175,10 +175,10 @@
       "name": "EeveeSpotifyReincarnated",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "SideloadLabs",
-      "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
-      "iconURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Ffiles.catbox.moe%2F9fgova.JPG",
+      "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
+      "iconURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2F9fgova.JPG",
       "localizedDescription": "Spotify Version: v9.2.2, EeveeSpotify Version: 7.5.1 Unpatched Version, pls use this if on Altstore/Sidestore, free cert",
-      "size": 160000000,
+      "size": 143420947,
       "subtitle": "Spotify 9.2.2 + EeveeSpotify 7.5.1 (Unpatched)",
       "tintColor": "1DB954",
       "version": "9.2.2",
@@ -189,8 +189,8 @@
           "version": "9.2.2",
           "date": "2026-12-01",
           "localizedDescription": "Updated to Spotify v9.2.2, Full release notes on github",
-          "downloadURL": "https://ipa.yiheng.run/p?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
-          "size": 160000000
+          "downloadURL": "https://ipa.yiheng.run/p.ipa?u=https%3A%2F%2Ffiles.catbox.moe%2Fspu47h.ipa",
+          "size": 143420947
         }
       ],
       "category": "music"

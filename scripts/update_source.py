@@ -19,7 +19,7 @@ HEADERS = {
     "User-Agent": "altstore-source-builder/1.0",
 }
 
-PROXY_BASE = os.environ.get("PROXY_BASE", "https://ipa.yiheng.run/p?u=").strip()
+PROXY_BASE = os.environ.get("PROXY_BASE", "https://ipa.yiheng.run/p.ipa?u=").strip()
 
 TOKEN = os.environ.get("GITHUB_TOKEN")
 if TOKEN:
@@ -32,6 +32,39 @@ def proxify(url):
     if str(url).startswith(PROXY_BASE):
         return url
     return PROXY_BASE + urllib.parse.quote(str(url), safe="")
+
+
+def remote_size(url):
+    if not url:
+        return None
+    candidates = [url]
+    proxied = proxify(url)
+    if proxied and proxied != url:
+        candidates.append(proxied)
+    headers = {
+        "User-Agent": "altstore-source-builder/1.0",
+        "Accept": "*/*",
+    }
+    for candidate in candidates:
+        try:
+            request = urllib.request.Request(candidate, method="HEAD", headers=headers)
+            with urllib.request.urlopen(request, timeout=15) as response:
+                value = response.headers.get("Content-Length")
+                if value and value.isdigit():
+                    return int(value)
+        except Exception:
+            pass
+        try:
+            request = urllib.request.Request(candidate, headers={**headers, "Range": "bytes=0-0"})
+            with urllib.request.urlopen(request, timeout=15) as response:
+                value = response.headers.get("Content-Range")
+                if value and "/" in value:
+                    total = value.rsplit("/", 1)[1]
+                    if total.isdigit():
+                        return int(total)
+        except Exception:
+            pass
+    return None
 
 
 def apply_proxy(app):
@@ -243,6 +276,13 @@ def main():
         "apps": apps,
     }
     for app in apps:
+        versions = app.get("versions") or []
+        for version in versions:
+            size = remote_size(version.get("downloadURL"))
+            if size:
+                version["size"] = size
+        if versions and versions[0].get("size"):
+            app["size"] = versions[0]["size"]
         apply_proxy(app)
     if source.get("iconURL"):
         source["iconURL"] = proxify(source["iconURL"])
