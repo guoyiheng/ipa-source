@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime
 from pathlib import Path
@@ -18,9 +19,31 @@ HEADERS = {
     "User-Agent": "altstore-source-builder/1.0",
 }
 
+PROXY_BASE = os.environ.get("PROXY_BASE", "https://ipa.yiheng.run/p?u=").strip()
+
 TOKEN = os.environ.get("GITHUB_TOKEN")
 if TOKEN:
     HEADERS["Authorization"] = f"Bearer {TOKEN}"
+
+
+def proxify(url):
+    if not url or not PROXY_BASE:
+        return url
+    if str(url).startswith(PROXY_BASE):
+        return url
+    return PROXY_BASE + urllib.parse.quote(str(url), safe="")
+
+
+def apply_proxy(app):
+    for key in ("downloadURL", "iconURL"):
+        if app.get(key):
+            app[key] = proxify(app[key])
+    for version in app.get("versions") or []:
+        for key in ("downloadURL", "iconURL"):
+            if version.get(key):
+                version[key] = proxify(version[key])
+    if app.get("screenshotURLs"):
+        app["screenshotURLs"] = [proxify(url) for url in app["screenshotURLs"]]
 
 
 def get_json(url):
@@ -219,6 +242,10 @@ def main():
         "tintColor": "#0A84FF",
         "apps": apps,
     }
+    for app in apps:
+        apply_proxy(app)
+    if source.get("iconURL"):
+        source["iconURL"] = proxify(source["iconURL"])
     if args.source_url:
         source["sourceURL"] = args.source_url
 
