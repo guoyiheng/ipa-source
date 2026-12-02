@@ -22,22 +22,26 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Regenerate apps.json
+      - name: Regenerate primary and fallback sources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: >-
-          python scripts/update_source.py
-          --source-url "https://ipa.yiheng.run/apps.json"
-          --output apps.json
+        run: |
+          python scripts/update_source.py \
+            --source-url "https://ipa.yiheng.run/apps.json" \
+            --output apps.json
+          python scripts/update_source.py \
+            --proxy-base "https://ipa-source.pages.dev/p.ipa?u=" \
+            --source-url "https://ipa-source.pages.dev/apps-pages.json" \
+            --output apps-pages.json
 
       - name: Commit changed source
         run: |
-          if git diff --quiet -- apps.json; then
+          if git diff --quiet -- apps.json apps-pages.json; then
             echo "No source changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add apps.json
+          git add apps.json apps-pages.json
           git commit -m "Update IPA source"
           git push

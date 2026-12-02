@@ -261,10 +261,16 @@ def build_eevee():
 
 
 def main():
+    global PROXY_BASE
+
     parser = argparse.ArgumentParser(description="Build an AltStore source for LiveContainer.")
     parser.add_argument("--output", default="apps.json", help="Output JSON path")
     parser.add_argument("--source-url", default=os.environ.get("SOURCE_URL"), help="Final public URL of this JSON")
+    parser.add_argument("--proxy-base", default=os.environ.get("PROXY_BASE"), help="Download proxy base URL")
     args = parser.parse_args()
+
+    if args.proxy_base is not None:
+        PROXY_BASE = args.proxy_base.strip()
 
     apps = [
         build_neofreebird(),

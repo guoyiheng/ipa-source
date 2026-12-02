@@ -2,11 +2,19 @@
 
 个人使用的 AltStore / LiveContainer IPA 源。
 
-正式地址：
+主地址：
 
 ```text
 https://ipa.yiheng.run/apps.json
 ```
+
+兼容备用源（Let’s Encrypt 证书链）：
+
+```text
+https://ipa-source.pages.dev/apps-pages.json
+```
+
+如果手机提示 TLS 错误、安全连接失败，优先改用备用源。备用源中的下载地址也全部走 `pages.dev`，不会再次连接自定义域名。
 
 当前包含：
 
@@ -63,10 +71,16 @@ ipa.yiheng.run
 
 ## 下载代理
 
-源里的下载地址会写成：
+主源的下载地址会写成：
 
 ```text
 https://ipa.yiheng.run/p.ipa?u=<原始下载地址>
+```
+
+备用源会写成：
+
+```text
+https://ipa-source.pages.dev/p.ipa?u=<原始下载地址>
 ```
 
 这个 Pages Function 会从 GitHub Releases 或 catbox 拉取文件，再通过 Cloudflare 转给手机。支持 `Range` 请求和断点续传，因此国内直连 GitHub 很慢时也能用；Eevee 原本在 catbox 上的 IPA 也能正常下载。
@@ -95,10 +109,22 @@ https://ipa.yiheng.run/p.ipa?u=<原始下载地址>
 https://ipa.yiheng.run/apps.json
 ```
 
+主源提示 TLS 错误时改用：
+
+```text
+https://ipa-source.pages.dev/apps-pages.json
+```
+
 也可以使用深链接：
 
 ```text
 livecontainer://source?url=https%3A%2F%2Fipa.yiheng.run%2Fapps.json
+```
+
+备用源深链接：
+
+```text
+livecontainer://source?url=https%3A%2F%2Fipa-source.pages.dev%2Fapps-pages.json
 ```
 
 LiveContainer 不会在后台自动更新 App。刷新源后点 `Install`，再选择相同 Bundle ID 的旧 App 进行替换。
@@ -108,3 +134,4 @@ LiveContainer 不会在后台自动更新 App。刷新源后点 `Install`，再�
 - Swipt 使用 nightly 构建，版本号可能长期保持 `0.1.0`，但构建号和日期会变化。
 - EeveeSpotifyReincarnated 使用非 PATCHED 的 IPA 条目；`.deb` 是越狱插件包，LiveContainer 不能直接安装，请用源里的 IPA。
 - 本仓库只保存源 JSON，不重新分发 IPA 安装包。
+- 主源使用 Cloudflare 自定义域名的 Google Trust Services 证书；部分旧客户端可能不信任。备用源使用 `pages.dev` 的 Let’s Encrypt 证书，专门用于兼容这类客户端。
