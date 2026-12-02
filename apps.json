@@ -1,0 +1,123 @@
+{
+  "name": "我的 IPA 源",
+  "identifier": "com.custom.sideloadsource",
+  "sourceURL": "https://ipa.yiheng.run/apps.json",
+  "subtitle": "NeoFreeBird、PiliPlus、Swipt、EeveeSpotify",
+  "description": "个人使用的 AltStore / LiveContainer 源。",
+  "iconURL": "https://avatars.githubusercontent.com/u/223575074?v=4",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "name": "NeoFreeBird (X)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "actuallyaridan, orionblur, nyaathea",
+      "subtitle": "NeoFreeBird 7.4.0 · X 12.46.1",
+      "localizedDescription": "NeoFreeBird 7.4.0，基于 X 12.46.1 的修改版。",
+      "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/x_icon_rounded.png",
+      "tintColor": "#000000",
+      "category": "social",
+      "version": "12.46.1",
+      "versionDate": "2026-11-30",
+      "versionDescription": "NeoFreeBird 7.4.0 · X 12.46.1",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+      "size": 296052296,
+      "versions": [
+        {
+          "version": "12.46.1",
+          "buildNumber": "1",
+          "buildVersion": "1",
+          "date": "2026-11-30",
+          "localizedDescription": "NeoFreeBird 7.4.0 · X 12.46.1",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "size": 296052296,
+          "sha256": "b0d39f6614ada714c11dea14e9850640db02052a2993bb384e6d544b96049c11",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline1.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline2.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline3.png"
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "Bilibili 第三方客户端",
+      "localizedDescription": "使用 Flutter 开发的 Bilibili 第三方客户端，支持 iOS、iPad、Android、Windows 和 Linux。",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/images/logo/logo.png",
+      "tintColor": "#FB7299",
+      "category": "entertainment",
+      "version": "2.2.1",
+      "versionDate": "2026-11-14",
+      "versionDescription": "PiliPlus 2.2.1 (build 5655)",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+      "size": 25053075,
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildNumber": "5655",
+          "buildVersion": "5655",
+          "date": "2026-11-14",
+          "localizedDescription": "PiliPlus 2.2.1 (build 5655)",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79"
+        }
+      ]
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "iOS automation platform",
+      "localizedDescription": "Swipt automates this iPhone or iPad with JavaScript swiplets.",
+      "iconURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "version": "0.1.0",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Swipt nightly build 99",
+      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+      "size": 48264251,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildNumber": "99",
+          "buildVersion": "99",
+          "date": "2026-12-01",
+          "localizedDescription": "Swipt nightly build 99",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 48264251,
+          "sha256": "d98e1d87bd5bce4bfe799660f41cdd2140a81c440d166790558cc02468d8bc85",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "EeveeSpotifyReincarnated",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "SideloadLabs",
+      "subtitle": "Spotify 9.2.2 + EeveeSpotify 7.5.1 (Unpatched)",
+      "localizedDescription": "Spotify 9.2.2 with EeveeSpotify 7.5.1. This is the unpatched build for AltStore/SideStore and free certificates.",
+      "iconURL": "https://files.catbox.moe/9fgova.JPG",
+      "tintColor": "#1DB954",
+      "category": "music",
+      "version": "9.2.2",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Updated to Spotify 9.2.2 with EeveeSpotify 7.5.1.",
+      "downloadURL": "https://files.catbox.moe/spu47h.ipa",
+      "size": 160000000,
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-01",
+          "localizedDescription": "Updated to Spotify 9.2.2 with EeveeSpotify 7.5.1.",
+          "downloadURL": "https://files.catbox.moe/spu47h.ipa",
+          "size": 160000000
+        }
+      ]
+    }
+  ]
+}

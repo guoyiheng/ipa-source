@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>我的 IPA 源</title>
+  <style>
+    :root {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: Canvas;
+      color: CanvasText;
+    }
+    main {
+      width: min(92vw, 560px);
+      padding: 32px;
+      box-sizing: border-box;
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #0a84ff;
+      font-weight: 650;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(32px, 8vw, 48px);
+      line-height: 1.05;
+    }
+    p {
+      margin: 12px 0;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0;
+    }
+    a,
+    button {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      padding: 12px 18px;
+      font: inherit;
+      font-weight: 650;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    a {
+      background: #0a84ff;
+      color: white;
+    }
+    button {
+      background: transparent;
+      color: inherit;
+      border-color: color-mix(in srgb, CanvasText 20%, transparent);
+    }
+    code {
+      display: block;
+      overflow-wrap: anywhere;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: color-mix(in srgb, CanvasText 7%, transparent);
+      font-size: 14px;
+    }
+    .hint {
+      color: color-mix(in srgb, CanvasText 60%, transparent);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">LiveContainer / AltStore</p>
+    <h1>我的 IPA 源</h1>
+    <p>包含 NeoFreeBird、PiliPlus、Swipt、EeveeSpotifyReincarnated（非 PATCHED）。</p>
+    <div class="actions">
+      <a href="livecontainer://source?url=https%3A%2F%2Fipa.yiheng.run%2Fapps.json">在 LiveContainer 中添加</a>
+      <button id="copy" type="button">复制源地址</button>
+    </div>
+    <code>https://ipa.yiheng.run/apps.json</code>
+    <p class="hint">如果按钮没有打开 App，请手动在 Sources 页面添加上面的地址。</p>
+  </main>
+  <script>
+    const copyButton = document.getElementById("copy");
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("https://ipa.yiheng.run/apps.json");
+        copyButton.textContent = "已复制";
+        setTimeout(() => copyButton.textContent = "复制源地址", 1500);
+      } catch {
+        copyButton.textContent = "请长按上方地址复制";
+      }
+    });
+  </script>
+</body>
+</html>
