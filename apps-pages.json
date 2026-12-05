@@ -146,13 +146,13 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "103",
-          "date": "2026-12-03",
+          "buildVersion": "106",
+          "date": "2026-12-05",
           "downloadURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
-          "size": 65347901,
-          "sha256": "f51f7a907490069e749c4078fc3a4be44e98982170ccce578984096d6eee47f8",
+          "size": 65547249,
+          "sha256": "2f9e02d3b3a62b3aecb4e9d9367d26dc5235edc3782708efce32b02dcc8ffb50",
           "minOSVersion": "16.4",
-          "buildNumber": "103"
+          "buildNumber": "106"
         }
       ],
       "appPermissions": {
@@ -164,10 +164,10 @@
         }
       },
       "version": "0.1.0",
-      "versionDate": "2026-12-03",
+      "versionDate": "2026-12-05",
       "versionDescription": "",
       "downloadURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fgithub.com%2Fswipt-automation%2Fswipt%2Freleases%2Fdownload%2Fnightly%2FSwipt.ipa",
-      "size": 65347901,
+      "size": 65547249,
       "subtitle": "iOS automation platform",
       "tintColor": "#0A84FF"
     },
