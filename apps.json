@@ -147,13 +147,13 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "108",
-          "date": "2026-12-06",
+          "buildVersion": "111",
+          "date": "2026-12-07",
           "downloadURL": "https://dl.yiheng.run/apps/io.nekohasekai.swipt/0.1.0/Swipt.ipa",
-          "size": 65676016,
-          "sha256": "9f0b0dc3bf6102dbe72c71ca551b673c02dcc5871b862b28d1bef716e43e718d",
+          "size": 65661138,
+          "sha256": "0a5a3e8f15fd68bbaf5ccb299cb64de0b0b172ef4c5a014a897e2bbc57caa4a5",
           "minOSVersion": "16.4",
-          "buildNumber": "108"
+          "buildNumber": "111"
         }
       ],
       "appPermissions": {
@@ -165,10 +165,10 @@
         }
       },
       "version": "0.1.0",
-      "versionDate": "2026-12-06",
+      "versionDate": "2026-12-07",
       "versionDescription": "",
       "downloadURL": "https://dl.yiheng.run/apps/io.nekohasekai.swipt/0.1.0/Swipt.ipa",
-      "size": 65676016,
+      "size": 65661138,
       "subtitle": "iOS automation platform",
       "tintColor": "#0A84FF"
     },
