@@ -10,12 +10,21 @@
       "name": "NeoFreeBird (X)",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "actuallyaridan, orionblur, nyaathea",
-      "subtitle": "NeoFreeBird version 7.4.0",
+      "subtitle": "NeoFreeBird version 7.4.2",
       "localizedDescription": "NeoFreeBird, looking like the modern X app.",
       "iconURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2Forionblur%2FNeoFreeBird%2Fv7%2Fresources%2Fx_icon_rounded.png",
       "tintColor": "#000000",
       "category": "lifestyle",
       "versions": [
+        {
+          "version": "12.51",
+          "buildVersion": "29",
+          "date": "2026-12-10",
+          "downloadURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.2%2FNeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "size": 268423146,
+          "minOSVersion": "15.4",
+          "localizedDescription": "Fixes\n- Fixed tweets and replies being unable to be sent\n- Fixed extremely slow loading times"
+        },
         {
           "version": "12.46.1",
           "buildVersion": "1",
@@ -96,11 +105,11 @@
           "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
         }
       },
-      "version": "12.46.1",
-      "versionDate": "2026-11-30",
-      "versionDescription": "New Features\n- Added option to disable double-tap to like\n- Removed the “Calls” button\n- Added an option to stop rendering all media (helps with limited data)\n- Updated “Block Link Tracking” to skip t.co altogether\n- Added options to hide Tweets labeled as AI or Promoted\n- Added options to hide the “Videos” and “Articles” tabs in the History section\n- Added the option to enable a vertical tab bar for the iPhone\n- Enabled the experimental “Undo refresh” option for all users\n\nFixes\n- Fixed the message bar not showing up on iPad\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\n- Fixed some issues with forced LTR mode\n- Updated how blocking the typing indicator works\n- Fixed XChat attachments not loading\n- Fixed a few stale keys with the web reply option\n- Fixed some small bugs in timeline filtering\n- Fixed the tweak not bypassing all sensitive media warnings\n- Fixed the app hiding the old Twitter logo\n- Fixed the Dim theme not rendering some elements as white\n- Fixed longer tweets (only for X Premium users) not being able to be sent\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\n- Fixed major network stalls (should speed up the app considerably now)\n- Fixed the dim theme so that it no longer needs a restart to take effect\n- Fixed the app being extremely slow when run in LiveContainer\n- Fixed the web login option not working for users with the new web client and past 12.46",
-      "downloadURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.0%2FNeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
-      "size": 296052296,
+      "version": "12.51",
+      "versionDate": "2026-12-10",
+      "versionDescription": "Fixes\n- Fixed tweets and replies being unable to be sent\n- Fixed extremely slow loading times",
+      "downloadURL": "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fgithub.com%2FNeoFreeBird%2Fapp%2Freleases%2Fdownload%2Fv7.4.2%2FNeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+      "size": 268423146,
       "screenshotURLs": [
         "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline1.png",
         "https://ipa-source.pages.dev/p.ipa?u=https%3A%2F%2Fraw.githubusercontent.com%2FNeoFreeBird%2Fapp%2Fv7%2Fresources%2Ftimeline%2Ftimeline2.png",
